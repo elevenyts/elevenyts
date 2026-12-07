@@ -74,7 +74,7 @@ Telegram bots, websites, bot deployment, API integration and automation.
 | | Project | What it does | Tech |
 |:-:|---|---|:-:|
 | 🎵 | [**ArtistMusic**](https://github.com/elevenyts/ArtistMusic) | Telegram music bot powered by Artistbots | `Python` |
-| 🎧 | [**ArtistXMusic**](https://github.com/elevenyts/ArtistXMusic) | Telegram voice-chat music bot, cookies-free | `
+| 🎧 | [**ArtistXMusic**](https://github.com/elevenyts/ArtistXMusic) | Telegram voice-chat music bot, cookies-free | `Python`
 
 <a href="https://github.com/elevenyts?tab=repositories">
   <img src="https://img.shields.io/badge/Explore%20All%20Repositories-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
